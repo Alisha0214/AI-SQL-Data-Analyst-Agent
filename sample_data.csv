@@ -1,0 +1,21 @@
+order_id,customer_name,region,product,category,quantity,unit_price,total_sales,order_date,status
+1001,Alice Johnson,North,Laptop,Electronics,2,850.00,1700.00,2024-01-05,Completed
+1002,Bob Smith,South,Chair,Furniture,5,120.00,600.00,2024-01-07,Completed
+1003,Carol White,East,Headphones,Electronics,3,75.00,225.00,2024-01-10,Completed
+1004,David Brown,West,Desk,Furniture,1,350.00,350.00,2024-01-12,Pending
+1005,Eva Martinez,North,Phone,Electronics,4,650.00,2600.00,2024-01-15,Completed
+1006,Frank Lee,South,Monitor,Electronics,2,400.00,800.00,2024-01-18,Completed
+1007,Grace Kim,East,Sofa,Furniture,1,900.00,900.00,2024-01-20,Cancelled
+1008,Henry Davis,West,Keyboard,Electronics,6,55.00,330.00,2024-01-22,Completed
+1009,Isabella Wilson,North,Bookshelf,Furniture,2,200.00,400.00,2024-01-25,Pending
+1010,James Taylor,South,Tablet,Electronics,3,500.00,1500.00,2024-01-28,Completed
+1011,Karen Anderson,East,Laptop,Electronics,1,850.00,850.00,2024-02-02,Completed
+1012,Liam Thomas,West,Chair,Furniture,4,120.00,480.00,2024-02-05,Completed
+1013,Mia Jackson,North,Phone,Electronics,2,650.00,1300.00,2024-02-08,Completed
+1014,Noah White,South,Desk,Furniture,3,350.00,1050.00,2024-02-10,Pending
+1015,Olivia Harris,East,Monitor,Electronics,1,400.00,400.00,2024-02-13,Completed
+1016,Paul Martin,West,Headphones,Electronics,5,75.00,375.00,2024-02-15,Completed
+1017,Quinn Thompson,North,Sofa,Furniture,2,900.00,1800.00,2024-02-18,Completed
+1018,Rachel Garcia,South,Keyboard,Electronics,3,55.00,165.00,2024-02-20,Cancelled
+1019,Sam Martinez,East,Tablet,Electronics,4,500.00,2000.00,2024-02-22,Completed
+1020,Tina Robinson,West,Bookshelf,Furniture,1,200.00,200.00,2024-02-25,Completed
